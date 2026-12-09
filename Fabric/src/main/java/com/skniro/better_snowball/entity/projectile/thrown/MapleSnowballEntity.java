@@ -34,7 +34,7 @@ public class MapleSnowballEntity
 
     private ParticleOptions getParticleParameters() {
         ItemStack itemStack = this.getItem();
-        return itemStack.isEmpty() ? ParticleTypes.ITEM_SNOWBALL : new ItemParticleOption(ParticleTypes.ITEM, itemStack.getItem());
+        return new ItemParticleOption(ParticleTypes.ITEM, itemStack.getItem());
     }
 
     @Override
